@@ -14,7 +14,7 @@ export const visitQuestions = [
   {
     question: "What food does Spunkmeyers serve?",
     answer:
-      "The food menu includes smash burgers, traditional and boneless wings, loaded fries, pizzas, sandwiches, wraps, salads and entrees. View the Menu page for item descriptions and prices, or download the printed menu.",
+      "The food menu includes burgers, traditional and boneless wings, loaded fries, pizzas, sandwiches, wraps, salads and entrees. View the Menu page for item descriptions and prices, or download the printed menu.",
   },
   {
     question: "Can I order Spunkmeyers for delivery?",

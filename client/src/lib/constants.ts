@@ -60,9 +60,9 @@ export const FOOD_IMAGES = [
   { src: IMAGES.wings, label: "Sauced Wings" },
   { src: IMAGES.nachos, label: "Loaded Nachos" },
   { src: IMAGES.pierogies, label: "Pierogies & Kielbasa" },
-  { src: IMAGES.smashBurgersLineup, label: "Smash Burgers" },
+  { src: IMAGES.smashBurgersLineup, label: "Burgers" },
   { src: IMAGES.shrimpGrits, label: "Shrimp & Grits" },
-  { src: IMAGES.burgerCloseup, label: "The Spunks Smash" },
+  { src: IMAGES.burgerCloseup, label: "A Spunks Burger" },
 ] as const;
 
 export const PHOTO_STRIP = [
@@ -77,7 +77,7 @@ export const PHOTO_STRIP = [
   { src: IMAGES.pierogies, label: "Pierogies" },
   { src: IMAGES.staffDuo, label: "The Crew" },
   { src: IMAGES.beerPerspective, label: "Cheers" },
-  { src: IMAGES.smashBurgersLineup, label: "Smash Burgers" },
+  { src: IMAGES.smashBurgersLineup, label: "Burgers" },
 ] as const;
 
 export const VIDEO = "/img/hero.mp4";

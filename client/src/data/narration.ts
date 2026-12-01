@@ -62,7 +62,7 @@ export const narration: Record<string, PageNarration> = {
         id: "food",
         title: "From our kitchen",
         anchor: "home-food",
-        text: `From our kitchen: smash burgers cooked to order, wings, loaded fries, and more, made fresh every day. Take a look at the full menu any time.`,
+        text: `From our kitchen: burgers cooked to order, wings, loaded fries, and more, made fresh every day. Take a look at the full menu any time.`,
       },
       {
         id: "sports",
@@ -79,7 +79,7 @@ export const narration: Record<string, PageNarration> = {
         id: "core",
         title: "The full menu",
         anchor: "menu-hero",
-        text: `Here is our menu. Wings with a big list of sauces and rubs, smash burgers, pizzas, Philly melts, tacos, handhelds, loaded fries, and more. Everything is cooked to order and made fresh daily, and we pour 18 beers on tap. Tap either page to read it full screen, or take the menu with you as a PDF.`,
+        text: `Here is our menu. Wings with 16 sauces and five dry rubs, burgers, pizzas, tacos, handhelds, bowls, and more. Everything is cooked to order and made fresh daily, and we pour 18 beers on tap. Tap either page to read it full screen, or take the menu with you as a PDF.`,
       },
     ],
   },

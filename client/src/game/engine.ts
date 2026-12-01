@@ -187,7 +187,7 @@ interface ObDef {
 
 const OB_DEFS: ObDef[] = [
   { kind: "stool", minScore: 0, weight: 3, cause: "a bar stool", inset: { l: 1, t: 1, r: 1, b: 0 } },
-  { kind: "burger", minScore: 0, weight: 2.5, cause: "a smash burger", inset: { l: 1, t: 1, r: 1, b: 0 } },
+  { kind: "burger", minScore: 0, weight: 2.5, cause: "a burger", inset: { l: 1, t: 1, r: 1, b: 0 } },
   { kind: "beer", minScore: 0, weight: 2, cause: "a beer", inset: { l: 1, t: 1, r: 3, b: 0 } },
   { kind: "pumpkin", minScore: 0, weight: 2, cause: "a pumpkin", inset: { l: 1, t: 2, r: 1, b: 0 } },
   { kind: "wings", minScore: 100, weight: 2.5, cause: "a basket of wings", inset: { l: 1, t: 2, r: 1, b: 0 } },

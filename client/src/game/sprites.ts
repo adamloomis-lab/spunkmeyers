@@ -108,7 +108,7 @@ export function buildKevin(): HeroSprites {
 
 /* ---------------- Obstacles ---------------- */
 
-// Smash burger: sesame bun, cheese, double patty, tomato, lettuce.
+// Burger: sesame bun, cheese, double patty, tomato, lettuce.
 const BURGER = [
   "....nnnnnnnn....",
   "..nnWnnnnnWnnn..",

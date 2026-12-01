@@ -11,12 +11,12 @@ export interface PageMetadata {
 }
 const restaurantImage = "/social/spunkmeyers-restaurant.jpg";
 const restaurantAlt =
-  "Spunkmeyers Pub & Grill smash burgers and the Buck Naked Bar patio in Wadsworth, Ohio";
+  "Spunkmeyers Pub & Grill burgers and the Buck Naked Bar patio in Wadsworth, Ohio";
 export const PAGE_METADATA: Record<string, PageMetadata> = {
   "/": {
     title: "Spunkmeyers Pub & Grill | Restaurant & Bar in Wadsworth, OH",
     description:
-      "Visit Spunkmeyers Pub & Grill at 993 High St in Wadsworth, Ohio. Smash burgers, wings, 18 beers on tap, an outdoor patio and Cleveland sports. View menu and hours.",
+      "Visit Spunkmeyers Pub & Grill at 993 High St in Wadsworth, Ohio. Burgers, wings, 18 beers on tap, an outdoor patio and Cleveland sports. View menu and hours.",
     image: restaurantImage,
     imageAlt: restaurantAlt,
     label: "Home",
@@ -24,10 +24,10 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
   "/menu": {
     title: "Menu: Burgers, Wings & More | Spunkmeyers Pub & Grill",
     description:
-      "Explore the Spunkmeyers menu in Wadsworth: smash burgers, wings, loaded fries, pizzas, sandwiches and more. Browse food prices, download the menu or order delivery.",
+      "Explore the Spunkmeyers menu in Wadsworth: burgers, wings, loaded fries, pizzas, sandwiches and more. Browse food prices, download the menu or order delivery.",
     image: "/social/spunkmeyers-menu.jpg",
     imageAlt:
-      "Wings and smash burgers served at Spunkmeyers Pub & Grill in Wadsworth",
+      "Wings and burgers served at Spunkmeyers Pub & Grill in Wadsworth",
     label: "Menu",
   },
   "/experience": {
@@ -139,7 +139,7 @@ export function getPageMetadata(path: string, christmas = false): PageMetadata {
       ...base,
       title: "Christmas Pop-Up Bar in Wadsworth | Spunkmeyers Pub & Grill",
       description:
-        "Visit Spunkmeyers Pub & Grill in Wadsworth, Ohio, for wall-to-wall Christmas, smash burgers, wings and cold beer. See our menu, hours and directions.",
+        "Visit Spunkmeyers Pub & Grill in Wadsworth, Ohio, for wall-to-wall Christmas, burgers, wings and cold beer. See our menu, hours and directions.",
       image: "/social/spunkmeyers-christmas-2026.jpg",
       imageAlt:
         "Christmas decorations and wings at Spunkmeyers Pub & Grill, Wadsworth's Christmas pop-up bar",

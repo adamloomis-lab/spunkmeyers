@@ -55,7 +55,7 @@ const CRASH_LINES: Record<string, string[]> = {
   Dave: ["Dropped the bass. And Dave.", "The low end just got lower. Sorry, Dave.", "Dave was holding it down. You took it down."],
   Bob: ["That was a lot of keys to run into.", "Bob just played every note at once.", "Bob learned piano in Zimbabwe. He did not learn to dodge."],
   "a bar stool": ["Stools: still undefeated.", "Somebody left that stool out on purpose."],
-  "a smash burger": ["Smashed by the smash burger.", "That burger's still the top seller. You're not."],
+  "a burger": ["Taken out by a burger.", "That burger's still the top seller. You're not."],
   "a basket of wings": ["Wings 1, Kevin 0.", "Sauced. Totally sauced."],
   "a beer": ["Spilled it. Party foul.", "That one's on you. Literally."],
   "the keg": ["The keg always wins.", "Kicked the keg. Not like that."],

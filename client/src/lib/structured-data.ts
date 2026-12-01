@@ -9,7 +9,7 @@ export const restaurantSchema = {
   name: BUSINESS.name,
   alternateName: ["Spunkmeyers", "Spunks"],
   description:
-    "Restaurant and pub in Wadsworth, Ohio, serving smash burgers, wings and American pub food, with 18 beers on tap, the Buck Naked Bar outdoor patio, Cleveland sports and a seasonal Christmas pop-up.",
+    "Restaurant and pub in Wadsworth, Ohio, serving burgers, wings and American pub food, with 18 beers on tap, the Buck Naked Bar outdoor patio, Cleveland sports and a seasonal Christmas pop-up.",
   url: `${SITE_URL}/`,
   telephone: "+1-330-334-5080",
   image: [

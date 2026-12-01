@@ -20,7 +20,7 @@ export const PALETTE: Record<string, string> = {
   X: "#e8601c", // Spunks orange
   x: "#b3400b", // Spunks orange dark
   n: "#e0a85a", // burger bun
-  m: "#5a2d12", // smash patty
+  m: "#5a2d12", // burger patty
   q: "#f2c530", // cheese
   l: "#5fbf4a", // lettuce
   h: "#f0a830", // beer amber

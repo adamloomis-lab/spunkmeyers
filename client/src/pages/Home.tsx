@@ -249,7 +249,7 @@ function SpxLager() {
   );
 }
 
-const marqueeText = "COLD BEER \u00B7 SMASH BURGERS \u00B7 BUCK NAKED BAR \u00B7 18 TAPS \u00B7 WADSWORTH'S PUB \u00B7 LIVE EVENTS \u00B7 BROWNS BACKER BAR \u00B7 OH-IO \u00B7 ";
+const marqueeText = "COLD BEER \u00B7 BURGERS \u00B7 BUCK NAKED BAR \u00B7 18 TAPS \u00B7 WADSWORTH'S PUB \u00B7 LIVE EVENTS \u00B7 BROWNS BACKER BAR \u00B7 OH-IO \u00B7 ";
 
 const reviews = [
   {
@@ -744,7 +744,7 @@ export default function Home() {
             {[
               { icon: Beer, title: "18 Beers on Tap", desc: "Updated daily. Always something new." },
               { icon: Sun, title: "Best Patio in Town", desc: "The Buck Naked Bar. Open air. Cold drinks." },
-              { icon: Flame, title: "Cooked to Order", desc: "Smash burgers, loaded fries, wings, and more. Made fresh daily." },
+              { icon: Flame, title: "Cooked to Order", desc: "Burgers, loaded fries, wings, and more. Made fresh daily." },
               { icon: Calendar, title: "Events & Game Days", desc: "Bingo, live music, and every big game." },
             ].map((item, i) => (
               <div
@@ -924,10 +924,10 @@ export default function Home() {
           <div className="flex items-center px-6 sm:px-12 lg:px-16 py-10 sm:py-16 lg:py-24">
             <div className="fade-up max-w-lg">
               <h2 className="text-4xl sm:text-5xl font-bold text-[#F5F0EB] mb-6 leading-[1.05] tracking-tight">
-                Smashed to Order.
+                Made Fresh. Made to Order.
               </h2>
               <p className="text-[#999] text-lg leading-relaxed mb-8">
-                Fresh off the flat top every time. Bold flavors, brioche buns, and the kind of food that keeps regulars coming back.
+                Fresh Angus burgers, wings in 16 sauces, and the kind of food that keeps regulars coming back.
               </p>
               <Link href="/menu" className="btn-premium">
                 See the Full Menu
