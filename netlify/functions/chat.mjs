@@ -19,8 +19,8 @@ THE PUB
 - We are a 21 and over bar for alcohol. We card, and we ask everyone to drink responsibly. All ages are welcome to dine.
 
 THE FOOD
-- Everything is cooked to order and made fresh daily. For every item and current prices, point visitors to the full menu at /menu. That page shows both menu pages (tap either one to read it full-screen) and has a "Download Full Menu (PDF)" button.
-- Core menu sections: Wings (boneless and traditional, with a big list of sauces and dry rubs), Starters, Overloaded Fries, Salads and Soups, Pizzas, Smash Burgers, Build Your Own Burger, Handhelds and wraps, Philly Melts, Tacos, Entrees, and Sides.
+- Everything is cooked to order and made fresh daily. For every item and current prices, point visitors to the full menu at /menu. That page shows both menu pages (tap either one to read it full-screen) and has a "Download the Menu (PDF)" button.
+- Core menu sections: Wings (boneless and traditional, plus a 30 wing platter, with 16 sauces and 5 dry rubs), Starters, Salads, Soups and Sides, Pizzas (12 inch), Burgers (each comes as a single or a double, and you can build your own), Tacos, Handhelds and wraps (including the Steak Philly and Chicken Philly), Entrees, Bowls (street corn bowls and loaded mac and cheese bowls), and Desserts.
 - Signature favorites include the Buck Naked Burger (our top selling burger, named after the Buck Naked Band) and the Spunkmeyer, our signature fried bologna sandwich.
 
 THE PATIO AND EXPERIENCE

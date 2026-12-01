@@ -8,19 +8,19 @@ import SEO from "@/components/SEO";
 import { Download, Expand } from "lucide-react";
 import MenuLightbox, { type MenuPage } from "@/components/MenuLightbox";
 
-// The actual printed menu (scanned front and back), for people who want to
-// see or download it exactly as it reads in the restaurant. Kept separate
+// The actual printed menu (front and back, from the pub's own PDF), for people
+// who want to see or download it exactly as it reads in the restaurant. Kept separate
 // from the itemized list below, which is the same content laid out for the
 // web.
 const MENU_PDF = "/menu/spunkmeyers-menu.pdf";
 const MENU_PAGES: MenuPage[] = [
   {
     src: "/img/menu-page-1.jpg",
-    alt: "Spunkmeyers Pub & Grill menu, page 1 of 2: wings, sauces, starters, overloaded fries, salads and soups",
+    alt: "Spunkmeyers Pub & Grill menu, page 1 of 2: starters, salads, pizzas, soups and sides, wings, sauces and dry rubs",
   },
   {
     src: "/img/menu-page-2.jpg",
-    alt: "Spunkmeyers Pub & Grill menu, page 2 of 2: pizzas, smash burgers, build your own, handhelds, Philly melts, tacos, entrees",
+    alt: "Spunkmeyers Pub & Grill menu, page 2 of 2: burgers, tacos, handhelds, entrees, bowls and desserts",
   },
 ];
 const MENU_SPREADS = [
@@ -29,6 +29,11 @@ const MENU_SPREADS = [
 ];
 
 import { menuData } from "@/data/menu";
+
+// The legend only explains marks the current menu actually uses.
+const hasGlutenSensitive = menuData.some(category =>
+  category.items.some(item => item.gf)
+);
 
 export default function Menu() {
   const [activeTab, setActiveTab] = useState("wings");
@@ -250,12 +255,7 @@ export default function Menu() {
                         key={rub}
                         className="bg-[#222] px-4 py-2 border border-white/5 text-[#F5F0EB] text-sm"
                       >
-                        {rub}{" "}
-                        {rub === "Bourbon" && (
-                          <span className="text-[8px] font-heading uppercase tracking-wider bg-[#E8601C] text-white px-1.5 py-0.5 rounded-sm ml-1">
-                            SPX
-                          </span>
-                        )}
+                        {rub}
                       </span>
                     ))}
                   </div>
@@ -309,12 +309,14 @@ export default function Menu() {
 
         {/* Legend */}
         <div className="border-t border-white/10 pt-6 mt-8 flex flex-wrap gap-6 text-sm text-[#999]">
-          <div className="flex items-center gap-2">
-            <span className="text-[8px] font-heading uppercase tracking-wider border border-green-500/50 text-green-400 px-1.5 py-0.5 rounded-sm">
-              GF
-            </span>
-            <span>Gluten Sensitive</span>
-          </div>
+          {hasGlutenSensitive && (
+            <div className="flex items-center gap-2">
+              <span className="text-[8px] font-heading uppercase tracking-wider border border-green-500/50 text-green-400 px-1.5 py-0.5 rounded-sm">
+                GF
+              </span>
+              <span>Gluten Sensitive</span>
+            </div>
+          )}
           <div className="flex items-center gap-2">
             <span className="text-[8px] font-heading uppercase tracking-wider bg-[#E8601C] text-white px-1.5 py-0.5 rounded-sm">
               SPX
@@ -322,6 +324,10 @@ export default function Menu() {
             <span>Spunkmeyers Original</span>
           </div>
         </div>
+        <p className="text-xs text-[#999] mt-4 leading-relaxed">
+          *Consuming raw or undercooked meats, poultry, seafood, shellfish, or
+          eggs may increase your risk of foodborne illness.
+        </p>
       </div>
 
       {/* Bottom spacer for mobile sticky button */}
