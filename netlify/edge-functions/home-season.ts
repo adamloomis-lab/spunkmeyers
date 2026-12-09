@@ -6,4 +6,6 @@ export default function homeSeason(request: Request) {
   if (isChristmasSeason()) return new URL("/home-christmas.html", request.url);
 }
 
-export const config = { path: "/" };
+// GET only: a form post that passes through this function loses its fields,
+// and Netlify Forms answers "missing form".
+export const config = { path: "/", method: "GET" };

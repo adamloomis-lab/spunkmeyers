@@ -178,7 +178,7 @@ function ApplicationForm() {
     formData.forEach((value, key) => body.append(key, value as string));
 
     try {
-      const res = await fetch("/", {
+      const res = await fetch("/careers", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: body.toString(),

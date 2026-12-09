@@ -132,7 +132,7 @@ function ContactForm() {
     formData.forEach((value, key) => body.append(key, value as string));
 
     try {
-      const res = await fetch("/", {
+      const res = await fetch("/contact", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: body.toString(),
