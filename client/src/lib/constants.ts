@@ -100,6 +100,11 @@ export const LINKS = {
   directions: "https://www.google.com/maps/dir//Spunkmeyers+Pub+%26+Grill,+993+High+St,+Wadsworth,+OH+44281",
 } as const;
 
+// Online table requests. Off since December 2026: the pub is too busy to take
+// them, so reservations are by phone only and only for parties of 8 or more.
+// Set to true to bring the Events page request form back.
+export const ONLINE_RESERVATIONS_OPEN: boolean = false;
+
 export const BUSINESS = {
   name: "Spunkmeyers Pub & Grill",
   address: "993 High St, Wadsworth, OH 44281",

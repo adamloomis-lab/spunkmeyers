@@ -29,7 +29,7 @@ export default function VisitQuestions() {
             Browse the Menu
           </Link>
           <Link href="/events" className="btn-ghost">
-            Events &amp; Party Requests
+            See Events
           </Link>
         </div>
       </div>

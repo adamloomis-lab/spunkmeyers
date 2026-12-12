@@ -4,7 +4,7 @@
  * Fonts: Oswald headlines, Lora body (global via CSS)
  * All photos are client-provided originals only
  */
-import { IMAGES, LINKS } from "@/lib/constants";
+import { BUSINESS, IMAGES, LINKS, ONLINE_RESERVATIONS_OPEN } from "@/lib/constants";
 import SEO from "@/components/SEO";
 import ReserveForm from "@/components/ReserveForm";
 import { useEffect, useRef } from "react";
@@ -180,27 +180,45 @@ export default function Events() {
             </div>
           </div>
 
-          {/* Reserve for the Game */}
-          <div data-narrate="events-reserve" className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 mb-12 sm:mb-20 fade-up">
-            <div className="lg:col-span-2">
+          {/* Reserve for the Game (online form is switched off by ONLINE_RESERVATIONS_OPEN) */}
+          {ONLINE_RESERVATIONS_OPEN ? (
+            <div data-narrate="events-reserve" className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 mb-12 sm:mb-20 fade-up">
+              <div className="lg:col-span-2">
+                <h2 className="text-3xl sm:text-4xl font-bold text-[#F5F0EB] mb-4 tracking-tight">
+                  Reserve for the Game
+                </h2>
+                <p className="text-[#999] text-base leading-relaxed mb-4">
+                  Rolling deep for the Browns game, a birthday, or Patio Palooza? Tell us when and
+                  how many, and we'll make sure there's a spot with a good view of the screens.
+                </p>
+                <p className="text-[#777] text-sm leading-relaxed">
+                  We'll call or text to confirm. Prefer to talk?{" "}
+                  <a href="tel:3303345080" className="text-[#E8601C] hover:text-[#F07A3A]">
+                    (330) 334-5080
+                  </a>
+                </p>
+              </div>
+              <div className="lg:col-span-3 bg-[#181818] border border-white/5 p-6 sm:p-8">
+                <ReserveForm />
+              </div>
+            </div>
+          ) : (
+            <div data-narrate="events-reserve" className="max-w-2xl mb-12 sm:mb-20 fade-up">
               <h2 className="text-3xl sm:text-4xl font-bold text-[#F5F0EB] mb-4 tracking-tight">
-                Reserve for the Game
+                Reservations by Phone, Parties of 8 or More
               </h2>
-              <p className="text-[#999] text-base leading-relaxed mb-4">
-                Rolling deep for the Browns game, a birthday, or Patio Palooza? Tell us when and
-                how many, and we'll make sure there's a spot with a good view of the screens.
+              <p className="text-[#999] text-base leading-relaxed mb-8">
+                We aren't taking online reservations right now. If you're bringing a party of 8
+                or more, call us and we'll set it up.
               </p>
-              <p className="text-[#777] text-sm leading-relaxed">
-                We'll call or text to confirm. Prefer to talk?{" "}
-                <a href="tel:3303345080" className="text-[#E8601C] hover:text-[#F07A3A]">
-                  (330) 334-5080
-                </a>
-              </p>
+              <a
+                href={BUSINESS.phoneLink}
+                className="btn-premium inline-flex items-center gap-3 text-base py-4 px-10"
+              >
+                Call {BUSINESS.phone}
+              </a>
             </div>
-            <div className="lg:col-span-3 bg-[#181818] border border-white/5 p-6 sm:p-8">
-              <ReserveForm />
-            </div>
-          </div>
+          )}
 
           {/* Facebook CTA Section */}
           <div className="events-cta-section p-10 sm:p-16 text-center fade-up">

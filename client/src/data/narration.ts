@@ -100,9 +100,9 @@ export const narration: Record<string, PageNarration> = {
       },
       {
         id: "reserve",
-        title: "Reserve for the game",
+        title: "Reservations by phone",
         anchor: "events-reserve",
-        text: `Bringing a big group or planning a game day? Request a spot right here on this page, and we will call or text to confirm. You can also reach us at ${BUSINESS.phone}.`,
+        text: `We are not taking online reservations right now. If you are bringing a party of 8 or more, call us at ${BUSINESS.phone} and we will set it up.`,
       },
     ],
   },
@@ -130,7 +130,7 @@ export const narration: Record<string, PageNarration> = {
         id: "reach",
         title: "How to reach us",
         anchor: "contact-hero",
-        text: `We would love to hear from you. Call us at ${BUSINESS.phone}, or use the form on this page to send a message, ask a question, or book a big group, and we will get back to you.`,
+        text: `We would love to hear from you. Call us at ${BUSINESS.phone}, or use the form on this page to send a message or ask a question, and we will get back to you.`,
       },
       {
         id: "visit",

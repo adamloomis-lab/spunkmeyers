@@ -39,6 +39,6 @@ export const visitQuestions = [
   {
     question: "How do I ask about a party or group visit?",
     answer:
-      "Use the party request form on the Events page, or call (330) 334-5080. Submitting the form is a request; the team will contact you to confirm the arrangements.",
+      "Call (330) 334-5080. Reservations are by phone only right now, and only for parties of 8 or more.",
   },
 ];

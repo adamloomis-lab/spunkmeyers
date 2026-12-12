@@ -42,7 +42,7 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
   "/events": {
     title: "Events, Bingo & Game Days | Spunkmeyers Pub & Grill",
     description:
-      "Plan a night at Spunkmeyers in Wadsworth with bingo, live entertainment, Cleveland sports and seasonal events. Check the latest lineup or send a party request.",
+      "Plan a night at Spunkmeyers in Wadsworth with bingo, live entertainment, Cleveland sports and seasonal events. Check the latest lineup. Parties of 8 or more can reserve by phone.",
     image: "/social/spunkmeyers-events.jpg",
     imageAlt: "Guests enjoying an event inside Spunkmeyers Pub & Grill",
     label: "Events",
